@@ -1,0 +1,19 @@
+.song-of-week {
+  background-color: var(--light-green);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+}
+
+.song-of-week-header {
+  width: 22%;
+  color: #ffffff;
+  /* background-color: red; */
+  font-size: 5rem;
+}
+
+.song-word {
+  color: var(--dark-green);
+  font-size: 7rem;
+}

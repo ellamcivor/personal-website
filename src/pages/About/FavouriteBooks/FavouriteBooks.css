@@ -1,0 +1,60 @@
+h2 {
+  font-size: 6rem;
+  color: var(--light-pink);
+}
+
+.favourite-books-container {
+  background-color: var(--dark-green);
+}
+
+.favourite-books-content {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.books-basket {
+  height: 80%;
+}
+
+.books-container {
+  /* background-color: rgba(255, 0, 0, 0.628); */
+  position: absolute;
+  height: 80%;
+  width: 60%;
+}
+
+.book {
+  height: 53%;
+  position: absolute;
+}
+
+#born-a-crime {
+  top: 10%;
+  left: 40%;
+  transform: rotate(-50deg);
+}
+
+#daisy-jones {
+  top: 50%;
+  left: 60%;
+  transform: rotate(70deg);
+}
+
+#if-we-were-villains {
+  left: 75%;
+  transform: rotate(15deg);
+}
+
+#ill-give-you-the-sun {
+  top: -3%;
+  left: 0%;
+  transform: rotate(-20deg);
+}
+
+#the-raven-boys {
+  bottom: 2%;
+  left: 10%;
+  transform: rotate(10deg);
+}

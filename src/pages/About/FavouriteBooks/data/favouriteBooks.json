@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Born A Crime",
+    "author": "Trevor Noah",
+    "goodreadsURL": "https://www.goodreads.com/book/show/29780253-born-a-crime?ref=nav_sb_ss_1_12",
+    "imageURL": "/images/books/born-a-crime.png",
+    "id": "born-a-crime"
+  },
+  {
+    "title": "Daisy Jones & The Six",
+    "author": "Taylor Jenkins Reid",
+    "goodreadsURL": "https://www.goodreads.com/book/show/40597810-daisy-jones-the-six?ref=nav_sb_ss_1_6",
+    "imageURL": "/images/books/daisy-jones.png",
+    "id": "daisy-jones"
+  },
+  {
+    "title": "If We Were Villains",
+    "author": "M.L. Rio",
+    "goodreadsURL": "https://www.goodreads.com/book/show/30319086",
+    "imageURL": "/images/books/if-we-were-villains.png",
+    "id": "if-we-were-villains"
+  },
+  {
+    "title": "I'll Give You The Sun",
+    "author": "Jandy Nelson",
+    "goodreadsURL": "https://www.goodreads.com/book/show/20820994",
+    "imageURL": "/images/books/ill-give-you-the-sun.png",
+    "id": "ill-give-you-the-sun"
+  },
+  {
+    "title": "The Raven Boys",
+    "author": "Maggie Stiefvater",
+    "goodreadsURL": "https://www.goodreads.com/book/show/17675462-the-raven-boys?ref=nav_sb_ss_1_14",
+    "imageURL": "/images/books/the-raven-boys.png",
+    "id": "the-raven-boys"
+  }
+]

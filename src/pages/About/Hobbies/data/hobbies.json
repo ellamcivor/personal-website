@@ -1,0 +1,42 @@
+[
+  {
+    "name": "coding",
+    "imageURL": "/images/hobbies/coding.PNG"
+  },
+  {
+    "name": "crochet",
+    "imageURL": "/images/hobbies/crochet.PNG"
+  },
+  {
+    "name": "drawing",
+    "imageURL": "/images/hobbies/drawing.PNG"
+  },
+  {
+    "name": "guitar",
+    "imageURL": "/images/hobbies/guitar.PNG"
+  },
+  {
+    "name": "paddle boarding",
+    "imageURL": "/images/hobbies/paddle-boarding.png"
+  },
+  {
+    "name": "piano",
+    "imageURL": "/images/hobbies/piano.png"
+  },
+  {
+    "name": "reading",
+    "imageURL": "/images/hobbies/reading.png"
+  },
+  {
+    "name": "sudoku",
+    "imageURL": "/images/hobbies/sudoku.png"
+  },
+  {
+    "name": "painting",
+    "imageURL": "/images/hobbies/painting.PNG"
+  },
+  {
+    "name": "video editing",
+    "imageURL": "/images/hobbies/video-editing.PNG"
+  }
+]

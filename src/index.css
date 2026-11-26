@@ -1,0 +1,31 @@
+:root {
+	/* colours */
+  --beige: #DDD3C9;
+	--light-pink: #ECC4C3;
+	--dark-pink: #B97D7B;
+	--dark-dark-pink: #805655;
+	--light-green: #928E5E;
+	--dark-green: #575527;
+
+	/* dimensions */
+	--menu-height: 90px;
+}
+
+body {
+	font-family: 'Inter Variable', sans-serif;
+	margin: 0;
+}
+
+h1 {
+	margin: 0;
+}
+
+h2 {
+	margin: 0;
+}
+
+p {
+  color: var(--light-green);
+  width: 30%;
+  line-height: 25px;
+}
