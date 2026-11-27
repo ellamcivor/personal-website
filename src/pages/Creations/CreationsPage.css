@@ -1,0 +1,53 @@
+.creations-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5%;
+  height: 100%;
+  min-height: 700px;
+}
+
+.creation-type {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  aspect-ratio: 50 / 50;
+  height: 40%;
+  overflow: hidden;
+}
+
+#crochet.creation-type {
+  background-color: #928E61;
+}
+
+#sketchbook.creation-type {
+  background-color: #474510;
+}
+
+#scrapbook.creation-type {
+  background-color: #BA7F7D;
+}
+
+.creation-image-container {
+  margin-top: 20%;
+  height: 50%;
+  aspect-ratio: 50/ 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: red; */
+}
+
+.creation-type-image {
+  max-height: 100%;
+  max-width: 130%;
+}
+
+.creation-label {
+  text-align: center;
+  /* font-weight: bold; */
+  font-size: 2rem;
+  color: #EBC4C6;
+  /* background-color: blue; */
+  width: 90%;
+}

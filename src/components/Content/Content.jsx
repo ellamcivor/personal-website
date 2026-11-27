@@ -8,7 +8,7 @@ export function Content() {
     <div className='content'>
       <Routes>
         <Route index element={<AboutPage />} />
-        <Route path='/my-creations' element={<CreationsPage />} />
+        <Route path='/creations' element={<CreationsPage />} />
       </Routes>
     </div>
   )

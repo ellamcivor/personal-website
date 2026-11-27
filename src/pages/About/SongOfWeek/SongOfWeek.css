@@ -3,7 +3,14 @@
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.song-of-week-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   gap: 70px;
+  position: relative;
 }
 
 .song-of-week-header {
@@ -11,9 +18,17 @@
   color: #ffffff;
   /* background-color: red; */
   font-size: 5rem;
+  z-index: 2;
 }
 
 .song-word {
   color: var(--dark-green);
   font-size: 7rem;
+}
+
+.song-of-week-stars {
+  position: absolute;
+  height: 90%;
+  left: 70%;
+  top: 7%;
 }

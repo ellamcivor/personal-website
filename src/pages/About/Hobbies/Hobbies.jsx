@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './Hobbies.css'
 import hobbiesData from './data/hobbies.json'
-import Stars from './images/stars.png'
+// import Stars from './images/stars.png'
 
 export function Hobbies() {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -19,7 +19,7 @@ export function Hobbies() {
   }
 
   return (
-    <section className='screen hobbies-container'>
+    <section className='screen hobbies-container green-background'>
 
       <div className='hobbies-content'>
         <div className='hobbies-row-1'>
@@ -57,7 +57,7 @@ export function Hobbies() {
         </div>
       </div>
 
-      <img src={Stars} className='hobbies-stars' />
+      {/* <img src={Stars} className='hobbies-stars' /> */}
 
     </section>
   )

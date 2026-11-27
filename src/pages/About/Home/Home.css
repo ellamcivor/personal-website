@@ -1,5 +1,5 @@
 .home-container {
-  background-color: var(--light-pink);
+  /* background-color: var(--light-pink); */
 }
 
 .home-content {
@@ -19,4 +19,11 @@
   height: 99%;
   bottom: 0;
   left: 33%;
+}
+
+.home-stars {
+  position: absolute;
+  height: 90%;
+  top: 5%;
+  left: 55%;
 }

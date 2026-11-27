@@ -1,9 +1,10 @@
 import './Home.css'
 import Me from './images/me.PNG'
+import Stars from './images/stars.png'
 
 export function Home() {
   return (
-    <section className='screen home-container'>
+    <section className='screen home-container light-pink-background'>
       <div className='screen-content home-content'>
         <h1 className='home-title'>ella mcivor</h1>
         <p>
@@ -14,6 +15,7 @@ export function Home() {
           and ideas in one place.
         </p>
         <img src={Me} className='self-photo' />
+        <img src={Stars} className='home-stars' />
       </div>
     </section>
   )

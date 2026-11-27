@@ -4,7 +4,7 @@ import favouriteBooks from './data/favouriteBooks.json'
 
 export function FavouriteBooks() {
   return (
-    <section className='screen favourite-books-container'>
+    <section className='screen favourite-books-container green-background'>
       <div className='screen-content favourite-books-content'>
 
         <h2 className='sideways-up'>favourite</h2>
