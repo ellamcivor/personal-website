@@ -29,13 +29,12 @@
 }
 
 .creation-image-container {
-  margin-top: 20%;
+  margin-top: 15%;
   height: 50%;
   aspect-ratio: 50/ 50;
   display: flex;
   justify-content: center;
   align-items: center;
-  /* background-color: red; */
 }
 
 .creation-type-image {
@@ -43,11 +42,22 @@
   max-width: 130%;
 }
 
+.creation-link {
+  text-decoration: none;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .creation-label {
   text-align: center;
-  /* font-weight: bold; */
-  font-size: 2rem;
+  font-size: 1.8rem;
   color: #EBC4C6;
-  /* background-color: blue; */
   width: 90%;
+  transition: font-size 0.3s;
+}
+
+.creation-label:hover {
+  font-size: 2rem;
 }
