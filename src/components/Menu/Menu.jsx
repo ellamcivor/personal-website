@@ -1,7 +1,9 @@
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import './Menu.css'
 
 export function Menu() {
+  const location = useLocation();
+
   const pages = [
     {
       title: "home",
@@ -29,7 +31,9 @@ export function Menu() {
     <div className='menu'>
       {
         pages.map((page) => (
-          <Link to={page.link} className='tab'>
+          <Link
+            to={page.link}
+            className={`tab ${location.pathname === page.link || location.pathname.startsWith(`${page.link}/`) ? 'selected' : 'unselected'}`}>
             {page.title}
           </Link>
         ))

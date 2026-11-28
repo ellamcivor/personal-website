@@ -21,7 +21,7 @@ export function CDPlayer() {
   }
 
   return (
-    <div className="cd-player widget small-widget">
+    <div className="cd-player">
       <audio
         ref={audioRef}
         src="/music/song-of-the-week.mp3"
@@ -30,7 +30,7 @@ export function CDPlayer() {
 
       <img
         src={CDImage}
-        className={isPlaying ? 'cd playing' : 'cd'}
+        className={`${isPlaying ? 'cd playing pause-cursor' : 'cd play-cursor'}`}
         onClick={togglePlay}
         alt="Song of the Week"
       />

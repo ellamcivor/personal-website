@@ -28,33 +28,40 @@ h2 {
 .book {
   height: 53%;
   position: absolute;
+  transition: transform 0.3s;
+  --rotation: 0deg;
+  transform: rotate(var(--rotation));
+}
+
+.book:hover {
+  transform: rotate(calc(var(--rotation) + 20deg)) scale(1.1);
 }
 
 #born-a-crime {
   top: 10%;
   left: 40%;
-  transform: rotate(-50deg);
+  --rotation: -50deg;
 }
 
 #daisy-jones {
   top: 50%;
   left: 60%;
-  transform: rotate(70deg);
+  --rotation: 70deg;
 }
 
 #if-we-were-villains {
   left: 75%;
-  transform: rotate(15deg);
+  --rotation: 15deg;
 }
 
 #ill-give-you-the-sun {
   top: -3%;
   left: 0%;
-  transform: rotate(-20deg);
+  --rotation: -20deg;
 }
 
 #the-raven-boys {
   bottom: 2%;
   left: 10%;
-  transform: rotate(10deg);
+  --rotation: 10deg;
 }
