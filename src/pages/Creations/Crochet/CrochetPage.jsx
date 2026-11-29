@@ -1,4 +1,5 @@
 import './CrochetPage.css'
+import crochetData from '../data/crochetProjects.json'
 
 export function CrochetPage() {
   return (
@@ -9,54 +10,14 @@ export function CrochetPage() {
 
         <div className='crochet-grid'>
 
-          <div className='crochet-item-container'>
-            <div className='crochet-image-container'>
-              <img src='/images/crochet/dumpling-stuffy.png' className='crochet-image' />
+          {crochetData.map((item) => (
+            <div className='crochet-item-container'>
+              <div className='crochet-image-container'>
+                <img src={item.src} className='crochet-image' />
+              </div>
+              <p className='crochet-label'>{item.name}</p>
             </div>
-            <p className='crochet-label'>dumpling stuffy</p>
-          </div>
-
-          <div className='crochet-item-container'>
-            <div className='crochet-image-container'>
-              <img src='/images/crochet/heart-stuffy.png' className='crochet-image' />
-            </div>
-            <p className='crochet-label'>heart stuffy</p>
-          </div>
-
-          <div className='crochet-item-container'>
-            <div className='crochet-image-container'>
-              <img src='/images/crochet/wasteland-pillow.png' className='crochet-image' />
-            </div>
-            <p className='crochet-label'>wasteland pillow</p>
-          </div>
-
-          <div className='crochet-item-container'>
-            <div className='crochet-image-container'>
-              <img src='/images/crochet/hat.png' className='crochet-image' />
-            </div>
-            <p className='crochet-label'>hat</p>
-          </div>
-
-          <div className='crochet-item-container'>
-            <div className='crochet-image-container'>
-              <img src='/images/crochet/turtle-stuffy.png' className='crochet-image' />
-            </div>
-            <p className='crochet-label'>turtle stuffy</p>
-          </div>
-
-          <div className='crochet-item-container'>
-            <div className='crochet-image-container'>
-              <img src='/images/crochet/crane-lake-pillow.png' className='crochet-image' />
-            </div>
-            <p className='crochet-label'>crane lake pillow</p>
-          </div>
-
-          <div className='crochet-item-container'>
-            <div className='crochet-image-container'>
-              <img src='/images/crochet/star-pillow.png' className='crochet-image' />
-            </div>
-            <p className='crochet-label'>star pillow</p>
-          </div>
+          ))}
 
         </div>
 

@@ -4,7 +4,19 @@
     "src": "/images/crochet/dumpling-stuffy.png"
   },
   {
-    "name": "crane lake pillow",
+    "name": "strawberry stuffy",
+    "src": "/images/crochet/strawberry-stuffy.png"
+  },
+  {
+    "name": "brent faiyaz 'wasteland' album throw pillow",
+    "src": "/images/crochet/wasteland-pillow.png"
+  },
+  {
+    "name": "winter hat",
+    "src": "/images/crochet/hat.png"
+  },
+  {
+    "name": "crane lake throw pillow",
     "src": "/images/crochet/crane-lake-pillow.png"
   },
   {
@@ -16,20 +28,8 @@
     "src": "/images/crochet/turtle-stuffy.png"
   },
   {
-    "name": "star pillow",
+    "name": "star throw pillow",
     "src": "/images/crochet/star-pillow.png"
-  },
-  {
-    "name": "strawberry stuffy",
-    "src": "/images/crochet/strawberry-stuffy.png"
-  },
-  {
-    "name": "brent faiyaz pillow",
-    "src": "/images/crochet/wasteland-pillow.png"
-  },
-  {
-    "name": "hat",
-    "src": "/images/crochet/hat.png"
   }
-  
+
 ]
