@@ -5,6 +5,8 @@ import { CreationsPage } from '../../pages/Creations/CreationsPage'
 import { CrochetPage } from '../../pages/Creations/Crochet/CrochetPage'
 import { SketchbookPage } from '../../pages/Creations/Sketchbook/SketchbookPage'
 import { ScrapbookPage } from '../../pages/Creations/Scrapbook/ScrapbookPage'
+import { ProjectsPage } from '../../pages/Projects/ProjectsPage'
+import { ExperiencePage } from '../../pages/Experience/ExperiencePage'
 // import { Footer } from '../Footer/Footer'
 
 export function Content() {
@@ -18,6 +20,8 @@ export function Content() {
           <Route path='sketchbook' element={<SketchbookPage />} />
           <Route path='scrapbook' element={<ScrapbookPage />} />
         </Route>
+        <Route path='/projects' element={<ProjectsPage />} />
+        <Route path='/experience' element={<ExperiencePage />} />
       </Routes>
       {/* <Footer /> */}
     </div>

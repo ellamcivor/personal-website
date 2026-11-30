@@ -15,7 +15,7 @@ body {
   /* font-family: 'Inter Variable', sans-serif; */
   font-family: "Inria Serif", serif;
   margin: 0;
-  cursor: url(./images/cursors/default-cursor.png) 0 0, auto;
+  /* cursor: url(./images/cursors/default-cursor.png) 0 0, auto; */
 }
 
 h1 {
@@ -38,7 +38,7 @@ p {
   cursor: pointer;
 }
 
-.star-cursor {
+/* .star-cursor {
   cursor: url(./images/cursors/star-cursor.png) 0 0, pointer;
 }
 
@@ -48,7 +48,7 @@ p {
 
 .pause-cursor {
   cursor: url(./images/cursors/pause-cursor.png) 0 0, pointer;
-}
+} */
 
 /* background colours */
 

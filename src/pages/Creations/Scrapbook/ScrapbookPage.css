@@ -1,3 +1,72 @@
 .scrapbook-page {
-	height: 100%;
+  /* padding-left: 50px;
+  padding-right: 50px; */
+  height: 100%;
+  width: 100vw;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.scrapbook-content {
+  height: 100vh;
+  width: 93%;
+  overflow: scroll;
+  /* background-color: red; */
+}
+
+.scrapbook-title {
+  margin-top: 50px;
+  margin-bottom: 100px;
+  font-size: 3rem;
+}
+
+.scrapbook-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  row-gap: 40px;
+  column-gap: 4%;
+  margin-bottom: 200px;
+  width: 100%;
+  /* background-color: lightblue; */
+}
+
+.scrapbook-container {
+  /* background-color: rgba(0, 0, 255, 0.653); */
+}
+
+.scrapbook-image {
+  width: 100%;
+}
+
+.scrapbook-label {
+  width: 90%;
+  color: var(--light-pink);
+  margin-left: 5%;
+}
+
+/* // 980 */
+
+@media (max-width: 1050px) {
+  .scrapbook-content {
+    width: 90%;
+  }
+
+  .scrapbook-grid {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 3%;
+  }
+}
+
+
+@media (max-width: 720px) {
+  .scrapbook-content {
+    width: 88%;
+  }
+
+  .scrapbook-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 20px;
+    column-gap: 4%;
+  }
 }

@@ -1,0 +1,27 @@
+.experience-page {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.experience-content {
+  width: 100%;
+  /* background-color: red; */
+  overflow: scroll;
+}
+
+.experience-section {
+  padding: 100px;
+}
+
+.experience-title {
+  color: var(--dark-green);
+  font-size: 5.5rem;
+}
+
+.experience-paragraph {
+  width: 100%;
+}
