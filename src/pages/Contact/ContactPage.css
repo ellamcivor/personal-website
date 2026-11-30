@@ -1,0 +1,54 @@
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  height: 68vh;
+  padding: 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-header {
+  color: var(--dark-green);
+  width: 400px;
+  font-size: 7rem;
+  margin-bottom: 50px;
+}
+
+.contact-link,
+.contact-email {
+  font-size: 1.7rem;
+  transition: color 0.3s;
+  font-weight: bold;
+}
+
+.contact-link:hover,
+.contact-email:hover {
+  color: var(--dark-green);
+}
+
+.contact-link {
+  text-decoration: none;
+  color: var(--light-green);
+  margin-bottom: 30px;
+  height: 5%;
+  display: flex;
+  /* background-color: red; */
+}
+
+.contact-icon {
+  height: 100%;
+  aspect-ratio: 50 / 50;
+  object-fit: contain;
+  margin-right: 15px;
+}
+
+.contact-email {
+  margin: 0;
+}
+
+.contact-image {
+  position: absolute;
+  height: 90%;
+  bottom: 0;
+  right: 0;
+}

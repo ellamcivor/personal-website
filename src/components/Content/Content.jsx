@@ -7,6 +7,7 @@ import { SketchbookPage } from '../../pages/Creations/Sketchbook/SketchbookPage'
 import { ScrapbookPage } from '../../pages/Creations/Scrapbook/ScrapbookPage'
 import { ProjectsPage } from '../../pages/Projects/ProjectsPage'
 import { ExperiencePage } from '../../pages/Experience/ExperiencePage'
+import { ContactPage } from '../../pages/Contact/ContactPage'
 // import { Footer } from '../Footer/Footer'
 
 export function Content() {
@@ -22,6 +23,7 @@ export function Content() {
         </Route>
         <Route path='/projects' element={<ProjectsPage />} />
         <Route path='/experience' element={<ExperiencePage />} />
+        <Route path='/contact' element={<ContactPage />} />
       </Routes>
       {/* <Footer /> */}
     </div>

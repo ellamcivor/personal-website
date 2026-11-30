@@ -6,6 +6,7 @@
   --dark-dark-pink: #805655;
   --light-green: #928E5E;
   --dark-green: #575527;
+  --dark-dark-green: #383619;
 
   /* dimensions */
   --menu-height: 69px;
@@ -57,6 +58,10 @@ p {
   background-size: contain;
 }
 
+.dark-dark-green-background {
+  background-color: var(--dark-dark-green);
+}
+
 .light-pink-background {
   background-image: url("/images/background/light-pink.png");
   background-size: cover;
@@ -65,4 +70,8 @@ p {
 .dark-pink-background {
   background-image: url("/images/background/dark-pink.png");
   background-size: contain;
+}
+
+.dark-dark-pink-background {
+  background-color: var(--dark-dark-pink);
 }

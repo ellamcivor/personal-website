@@ -4,24 +4,43 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  height: 95vh;
 }
 
 .experience-content {
   width: 100%;
   /* background-color: red; */
   overflow: scroll;
+  padding-bottom: 150px;
 }
 
 .experience-section {
-  padding: 100px;
+  padding: 50px 100px 100px;
 }
 
 .experience-title {
   color: var(--dark-green);
   font-size: 5.5rem;
+  margin-bottom: 50px;
+}
+
+.experience-title.dark-pink {
+  color: var(--dark-pink);
 }
 
 .experience-paragraph {
   width: 100%;
+  text-align: justify;
+}
+
+.experience-paragraph.light-pink {
+  color: var(--light-pink);
+}
+
+.experience-image {
+  float: right;
+  margin-left: 50px;
+  margin-bottom: 20px;
+  width: 60%;
+  overflow: hidden;
 }

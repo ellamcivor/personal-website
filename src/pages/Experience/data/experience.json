@@ -2,11 +2,14 @@
   {
     "id": "1",
     "title": "Etobicoke School of the Arts",
-    "image": "/images/JournalEntries/esa.png",
+    "image": "/images/experience/esa.png",
     "body": [
       "At Etobicoke School of the Arts, I studied as a Contemporary Arts major in an environment that prioritized creativity, independence, and conceptual thinking. We were given a unique freedom to explore disciplines like drawing, painting, animation, and architecture, while also experimenting with new mediums such as sculpting with everyday objects.",
-      "This open-minded environment pushed me to develop strong self-discipline and initiative, as we were often responsible for creating our own direction without strict guidelines or deadlines. In many ways, this freedom made the experience more demanding but also far more rewarding, as it taught me how to think critically and creatively without relying solely on external direction. Regular critiques, led primarily by the students, helped me to build confidence in presenting ideas, thinking"
-    ]
+      "This open-minded environment pushed me to develop strong self-discipline and initiative, as we were often responsible for creating our own direction without strict guidelines or deadlines. In many ways, this freedom made the experience more demanding but also far more rewarding, as it taught me how to think critically and creatively without relying solely on external direction. Regular critiques, led primarily by the students, helped me to build confidence in presenting ideas and giving constructive feedback",
+      "This program emphazised conceptual art, encouraging us to create, with intention. We used art as a way to explore ideas, communicate meaning, and address problems, rather than focusing solely on technical excecution. This mindset has had a lasting impact on how I approach challenges beyond art, shaping the way I think, create, and solve problems in general.",
+      "I took animation courses at ESA where I worked on projects such as a collaborative claymation film and flipbooks, as well as learned tools like Adobe Animate. Here, I gained my first exposure to coding by working with HTML, an experience that later influenced my interest in technology."
+    ],
+    "background": ""
   },
   {
     "id": "2",
@@ -16,7 +19,9 @@
       "Portfolio Day is an annual exhibition for senior Contemporary Arts students, where we transform the entire school into a gallery, filling hallways, classrooms, locker rooms and even the cafeteria for our work. The event brings together hundreds of university representatives across North America, Europe, and Asia, along with over a thousand public visitors in the evening.",
       "For me, this experience was a major turning point in building confidence. Presenting my work to professionals helped me to become far more comfortable with public speaking and connecting with new people.",
       "My portfolio took the form of an installation in the school cafeteria. It was a walk in structure made of frosted plexiglass and wooden panels. It featured sculptural elements built from cardboard tubes in place of one of the walls, and double as shelving for achritectural models, alongside projections of my animations and a collection of my sketchbooks and drawings. The piece brought together multiple mediums to reflect both my creative process and interests."
-    ]
+    ],
+    "background": "dark-dark-green-background",
+    "titleColor": "dark-pink"
   },
   {
     "id": "3",
@@ -26,7 +31,8 @@
       "I began my studies at the University of Guelph as a Mathematical Science major, but after taking my first programming course, I began to realize my passion for Computer Science. This led me to switch into the program in my third year, while continuing to keep mathematics as an important area of application in my studies.",
       "Making this transition later in my degree was initially intimidating, and I experienced some imposter syndrome. What made the biggest difference was working on team-based projects and building connections with other students in the program, which helped me to grow both techinically and professionally.",
       "Connecting with other women in STEM was an especially meaningful part of my experience. Being able to share perspectives with people who had similar experiences played an important role in building my confidence and sense of belonging in the field."
-    ]
+    ],
+    "background": ""
   },
   {
     "id": "4",
@@ -35,15 +41,19 @@
     "body": [
       "I have been tutoring math since high school and currently work with Kaleidoscope Learning, where I support students with learning disabilities. This experience has taught me that there is no one-size-fits-all approach to learning, and has strengthened my ability to adapt lessons to fit each student's individual needs.",
       "I primarily tutor high school Calculus, a subject that I have worked with extensively. Over time, teaching it regularly has made the concepts feel intuitive, and I enjoy helping students build both understanding and confidence in the material."
-    ]
+    ],
+    "background": "dark-dark-pink-background",
+    "titleColor": "dark-pink",
+    "paragraphColor": "light-pink"
   },
   {
     "id": "5",
     "title": "Restaurant Industry",
-    "image": "",
+    "image": "/images/experience/restaurant-industry.png",
     "body": [
       "I have worked as a host, server, and bartender in both Toronto and Muskoka for the past six years, an experience that has had a major impact on my personal and professional growth. While I've always been drawn to the analytical and problem-solving work, the restaurant industry helped me develop strong communication and teamwork skills, making me a more well-rounded individual.",
       "Over time, it completely changed my confidence socially. I went from being very shy to genuinely enjoying meeting new people and working in fast-paced, collaborative environments. It also has given me the opportunity to connect with people from a wide range of backgrounds, further strengthening my ability to communicate and adapt."
-    ]
+    ],
+    "background": ""
   }
 ]
