@@ -30,7 +30,7 @@ export function CDPlayer() {
 
       <img
         src={CDImage}
-        className={`${isPlaying ? 'cd playing pause-cursor' : 'cd play-cursor'}`}
+        className={`${isPlaying ? 'cd playing' : 'cd'} pointer`}
         onClick={togglePlay}
         alt="Song of the Week"
       />

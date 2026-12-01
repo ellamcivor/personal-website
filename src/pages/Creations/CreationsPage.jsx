@@ -34,7 +34,7 @@ export function CreationsPage() {
         <div className='creation-image-container'>
           <img src={Scrapbook} className='creation-type-image' />
         </div>
-        <Link to='/creations/scrapbook' className='creation-link'>
+        <Link to='/creations/scrapbooks' className='creation-link'>
           <p className='creation-label pointer'>
             scrapbooks →
           </p>

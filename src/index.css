@@ -19,6 +19,10 @@ body {
   /* cursor: url(./images/cursors/default-cursor.png) 0 0, auto; */
 }
 
+button {
+  cursor: pointer;
+}
+
 h1 {
   margin: 0;
 }

@@ -14,25 +14,20 @@
   margin-bottom: 50px;
 }
 
-.contact-link,
-.contact-email {
+.contact-link {
   font-size: 1.7rem;
   transition: color 0.3s;
-  font-weight: bold;
+  color: var(--dark-green);
+  margin-bottom: 30px;
+  height: 5%;
+  display: flex;
+  text-decoration: none;
 }
 
 .contact-link:hover,
 .contact-email:hover {
-  color: var(--dark-green);
-}
-
-.contact-link {
-  text-decoration: none;
-  color: var(--light-green);
-  margin-bottom: 30px;
-  height: 5%;
-  display: flex;
-  /* background-color: red; */
+  /* color: var(--dark-green); */
+  opacity: 70%;
 }
 
 .contact-icon {
@@ -44,6 +39,7 @@
 
 .contact-email {
   margin: 0;
+  color: var(--dark-green);
 }
 
 .contact-image {

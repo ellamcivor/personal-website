@@ -3,7 +3,7 @@ import sketchbookData from '../data/sketchbookData.json'
 
 export function SketchbookPage() {
   return (
-    <div className='sketchbook-page dark-pink-background'>
+    <div className='sketchbook-page green-background'>
 
       <div className='sketchbook-content'>
         <h2 className='sketchbook-title'>sketchbook</h2>

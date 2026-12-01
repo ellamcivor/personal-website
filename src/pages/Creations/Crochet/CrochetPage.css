@@ -23,8 +23,8 @@
 
 .crochet-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  row-gap: 40px;
+  grid-template-columns: repeat(5, 1fr);
+  row-gap: 30px;
   column-gap: 2%;
   margin-bottom: 200px;
   width: 100%;
@@ -36,12 +36,13 @@
 }
 
 .crochet-image-container {
-  background-color: var(--light-pink);
+  /* background-color: var(--light-pink); */
+  background-color: #ebcccc;
   aspect-ratio: 11 / 16;
   display: flex;
   justify-content: center;
   align-items: center;
-  border-radius: 10px;
+  border-radius: 7px;
 }
 
 .crochet-image {

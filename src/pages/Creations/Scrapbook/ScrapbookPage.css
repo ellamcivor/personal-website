@@ -33,6 +33,8 @@
 
 .scrapbook-container {
   /* background-color: rgba(0, 0, 255, 0.653); */
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .scrapbook-image {

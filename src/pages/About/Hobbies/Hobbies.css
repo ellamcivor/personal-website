@@ -82,7 +82,12 @@
   background: none;
   border: none;
   font-size: 5rem;
-  color: #ffffff;
+  color: var(--beige);
+  transition: font-size 0.2s ease;
+}
+
+.arrow:hover {
+  font-size: 5.4rem;
 }
 
 .hobbies-stars {
