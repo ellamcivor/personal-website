@@ -1,11 +1,13 @@
 .crochet-page {
   /* padding-left: 50px;
   padding-right: 50px; */
-  height: 90vh;
+  height: 92vh;
   width: 100vw;
   overflow: hidden;
   display: flex;
   justify-content: center;
+  /* background-color: #f5e6e6; */
+  /* background-image: url('https://i.pinimg.com/736x/62/ad/44/62ad440a1aab57d90afb056c7e9ff8f9.jpg'); */
 }
 
 .crochet-content {
@@ -15,15 +17,16 @@
   /* background-color: red; */
 }
 
-.crochet-title {
+.crochet-page h2 {
   margin-top: 50px;
-  margin-bottom: 100px;
+  margin-bottom: 50px;
   font-size: 3rem;
+  color: var(--light-pink);
 }
 
 .crochet-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   row-gap: 30px;
   column-gap: 2%;
   margin-bottom: 200px;
@@ -36,8 +39,9 @@
 }
 
 .crochet-image-container {
-  /* background-color: var(--light-pink); */
-  background-color: #ebcccc;
+  background-color: var(--light-pink);
+  /* background-color: #ead6d6;
+  background-color: #fbe7e7; */
   aspect-ratio: 11 / 16;
   display: flex;
   justify-content: center;
@@ -51,6 +55,7 @@
 
 .crochet-label {
   width: 90%;
+  /* color: var(--light-pink); */
   color: var(--light-pink);
   margin-left: 5%;
 }

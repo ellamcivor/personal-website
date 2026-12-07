@@ -6,6 +6,9 @@
   overflow: hidden;
   display: flex;
   justify-content: center;
+  /* background-color: #f5e6e6; */
+  /* background-image: url('https://i.pinimg.com/736x/62/ad/44/62ad440a1aab57d90afb056c7e9ff8f9.jpg'); */
+  color: var(--dark-pink);
 }
 
 
@@ -16,18 +19,15 @@
   /* background-color: red; */
 }
 
-.sketchbook-title {
+.sketchbook-page h2 {
   margin-top: 50px;
-  margin-bottom: 100px;
+  margin-bottom: 50px;
   font-size: 3rem;
-  /* color: var(--dark-green); */
-  /* color: black; */
-  color: var(--light-pink);
 }
 
 .sketchbook-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   row-gap: 40px;
   column-gap: 4%;
   margin-bottom: 200px;

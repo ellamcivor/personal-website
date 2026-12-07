@@ -37,6 +37,13 @@ p {
   line-height: 25px;
 }
 
+hr {
+  margin-bottom: 50px;
+  height: 2px;
+  border: none;
+  background-color: var(--dark-pink);
+}
+
 /* cursors */
 
 .pointer {

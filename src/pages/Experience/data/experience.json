@@ -32,7 +32,9 @@
       "Making this transition later in my degree was initially intimidating, and I experienced some imposter syndrome. What made the biggest difference was working on team-based projects and building connections with other students in the program, which helped me to grow both techinically and professionally.",
       "Connecting with other women in STEM was an especially meaningful part of my experience. Being able to share perspectives with people who had similar experiences played an important role in building my confidence and sense of belonging in the field."
     ],
-    "background": ""
+    "background": "",
+    "link": "https://www.linkedin.com/in/ella-mcivor-588272265/details/courses/",
+    "linkText": "View the full list of courses I took at Guelph here!"
   },
   {
     "id": "4",
@@ -50,6 +52,7 @@
     "id": "5",
     "title": "Restaurant Industry",
     "image": "/images/experience/restaurant-industry.png",
+    "imageSize": "medium",
     "body": [
       "I have worked as a host, server, and bartender in both Toronto and Muskoka for the past six years, an experience that has had a major impact on my personal and professional growth. While I've always been drawn to the analytical and problem-solving work, the restaurant industry helped me develop strong communication and teamwork skills, making me a more well-rounded individual.",
       "Over time, it completely changed my confidence socially. I went from being very shy to genuinely enjoying meeting new people and working in fast-paced, collaborative environments. It also has given me the opportunity to connect with people from a wide range of backgrounds, further strengthening my ability to communicate and adapt."

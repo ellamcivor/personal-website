@@ -1,11 +1,23 @@
 .creations-page {
   display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  min-height: 700px;
+  gap: 5%;
+  /* background-color: var(--dark-green); */
+  /* background-image: url('./images/stars.png'); */
+  /* background-color: #55533A; */
+  /* background-image: url('https://i.pinimg.com/736x/62/ad/44/62ad440a1aab57d90afb056c7e9ff8f9.jpg'); */
+}
+
+/* .creations-options-container {
+  display: flex;
   justify-content: center;
   align-items: center;
   gap: 5%;
-  height: 100%;
-  min-height: 700px;
-}
+} */
 
 .creation-type {
   display: flex;
@@ -16,6 +28,14 @@
   /* width: 25%;
   aspect-ratio: 50 / 70; */
   overflow: hidden;
+  border-radius: 10px;
+  filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 0.5));
+}
+
+@media (max-width: 1300px) {
+  .creations-page {
+    gap: 3%;
+  }
 }
 
 @media (max-width: 1000px) {
@@ -29,7 +49,7 @@
 }
 
 #crochet.creation-type {
-  background-color: #928E61;
+  background-color: #928e61;
 }
 
 #sketchbook.creation-type {
@@ -37,7 +57,7 @@
 }
 
 #scrapbook.creation-type {
-  background-color: #BA7F7D;
+  background-color: #ba7f7d;
 }
 
 .creation-image-container {

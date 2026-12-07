@@ -7,7 +7,8 @@ export function ScrapbookPage() {
     <div className='page scrapbook-page green-background'>
       <div className='scrapbook-content'>
 
-        <h2 className='scrapbook-title'>scrapbooks</h2>
+        <h2>scrapbooks</h2>
+        {/* <hr /> */}
 
         <div className='scrapbook-grid'>
 

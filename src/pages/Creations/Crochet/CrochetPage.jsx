@@ -6,7 +6,8 @@ export function CrochetPage() {
     <div className='page crochet-page green-background'>
       <div className='crochet-content'>
 
-        <h2 className='crochet-title'>crochet</h2>
+        <h2>crochet</h2>
+        {/* <hr /> */}
 
         <div className='crochet-grid'>
 

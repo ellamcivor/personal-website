@@ -17,7 +17,7 @@ export function FlipBook({ pages }) {
         usePortrait={false}
       >
         {pages.map((page, index) => (
-          <div className={`${page.number === '1' ? 'cover-page' : 'book-page'}`} key={index}>
+          <div className={`${page.number === '1' ? 'cover-page' : 'book-page'} pointer`} key={index}>
             <img src={page.src} alt={`Book page ${index + 1}`} />
           </div>
         ))}

@@ -6,7 +6,8 @@ export function SketchbookPage() {
     <div className='sketchbook-page green-background'>
 
       <div className='sketchbook-content'>
-        <h2 className='sketchbook-title'>sketchbook</h2>
+        <h2>sketchbook</h2>
+        {/* <hr /> */}
 
         <div className='sketchbook-grid'>
 

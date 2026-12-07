@@ -6,6 +6,7 @@
   overflow: hidden;
   display: flex;
   justify-content: center;
+  /* background-image: url('https://i.pinimg.com/736x/62/ad/44/62ad440a1aab57d90afb056c7e9ff8f9.jpg'); */
 }
 
 .scrapbook-content {
@@ -15,9 +16,9 @@
   /* background-color: red; */
 }
 
-.scrapbook-title {
+.scrapbook-page h2 {
   margin-top: 50px;
-  margin-bottom: 100px;
+  margin-bottom: 50px;
   font-size: 3rem;
 }
 

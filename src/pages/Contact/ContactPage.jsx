@@ -8,6 +8,7 @@ import EmailIcon from './images/email.PNG'
 export function ContactPage() {
   return (
     <div className='contact-page light-pink-background'>
+
       <h2 className='contact-header'>find me elsewhere!</h2>
 
       <a href="/data/Ella_McIvor_Resume_2026.pdf" target="_blank" rel="noreferrer" className='contact-link'>

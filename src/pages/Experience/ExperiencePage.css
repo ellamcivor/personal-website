@@ -11,7 +11,7 @@
   width: 100%;
   /* background-color: red; */
   overflow: scroll;
-  padding-bottom: 150px;
+  padding-bottom: 250px;
 }
 
 .experience-section {
@@ -41,6 +41,17 @@
   float: right;
   margin-left: 50px;
   margin-bottom: 20px;
-  width: 60%;
+  width: 50%;
   overflow: hidden;
+}
+
+.experience-image.medium {
+  width: 40%;
+  float: left;
+  margin-left: 0;
+  margin-right: 50px;
+}
+
+.experience-link {
+  color: var(--light-green);
 }
