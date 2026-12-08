@@ -16,7 +16,7 @@ export function ExperiencePage() {
               <p className={`experience-paragraph ${section.paragraphColor}`}>{paragraph}</p>
             ))}
             {section.link &&
-              <a href={section.link} target="_blank" rel="noreferrer" className={`experience-link ${section.linkColor}`}>
+              <a href={section.link} target='_blank' rel='noreferrer' className={`experience-link ${section.linkColor}`}>
                 {section.linkText}
               </a>
             }

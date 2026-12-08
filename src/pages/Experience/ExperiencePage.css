@@ -9,9 +9,7 @@
 
 .experience-content {
   width: 100%;
-  /* background-color: red; */
   overflow: scroll;
-  /* padding-bottom: 250px; */
   padding-bottom: 10%;
 }
 

@@ -9,7 +9,6 @@ import { IndividualScrapbookPage } from '../../pages/Creations/Scrapbook/Individ
 import { ProjectsPage } from '../../pages/Projects/ProjectsPage'
 import { ExperiencePage } from '../../pages/Experience/ExperiencePage'
 import { ContactPage } from '../../pages/Contact/ContactPage'
-// import { Footer } from '../Footer/Footer'
 
 export function Content() {
   return (
@@ -29,7 +28,6 @@ export function Content() {
         <Route path='/experience' element={<ExperiencePage />} />
         <Route path='/contact' element={<ContactPage />} />
       </Routes>
-      {/* <Footer /> */}
     </div>
   )
 }

@@ -29,7 +29,6 @@
 
 .contact-link:hover,
 .contact-email:hover {
-  /* color: var(--dark-green); */
   opacity: 70%;
 }
 

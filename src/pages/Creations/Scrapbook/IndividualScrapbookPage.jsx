@@ -16,7 +16,6 @@ export function IndividualScrapbookPage() {
 
   return (
     <div className='page individual-scrapbook-page green-background'>
-      {/* {scrapbook.title} */}
       <FlipBook pages={scrapbook.pages} />
       <div className='individual-scrapbook-title-container'>
         <h2>{scrapbook.title}</h2>

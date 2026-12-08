@@ -5,16 +5,10 @@
 
 .home-content {
   position: relative;
-  /* background-color: red; */
-  /* margin-left: 100px; */
-  /* display: flex;
-  flex-direction: column;
-  justify-content: space-between; */
 }
 
 .home-title {
   color: var(--dark-green);
-  /* font-size: 8rem; */
   font-size: 10rem;
   width: 30%;
   line-height: 90%;
@@ -30,7 +24,6 @@
   position: absolute;
   height: 99%;
   bottom: 0;
-  /* left: 33%; */
   left: 42%;
 }
 
@@ -38,6 +31,5 @@
   position: absolute;
   height: 90%;
   top: 5%;
-  /* left: 55%; */
   left: 65%;
 }

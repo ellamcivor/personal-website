@@ -3,10 +3,6 @@ h2 {
   color: var(--light-pink);
 }
 
-.favourite-books-container {
-  /* background-color: var(--dark-green); */
-}
-
 .favourite-books-content {
   position: relative;
   display: flex;
@@ -19,7 +15,6 @@ h2 {
 }
 
 .books-container {
-  /* background-color: rgba(255, 0, 0, 0.628); */
   position: absolute;
   height: 80%;
   width: 60%;

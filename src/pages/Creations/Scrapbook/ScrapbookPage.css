@@ -1,19 +1,15 @@
 .scrapbook-page {
-  /* padding-left: 50px;
-  padding-right: 50px; */
   height: 100%;
   width: 100vw;
   overflow: hidden;
   display: flex;
   justify-content: center;
-  /* background-image: url('https://i.pinimg.com/736x/62/ad/44/62ad440a1aab57d90afb056c7e9ff8f9.jpg'); */
 }
 
 .scrapbook-content {
   height: 100vh;
   width: 93%;
   overflow: scroll;
-  /* background-color: red; */
 }
 
 .scrapbook-page h2 {
@@ -29,11 +25,9 @@
   column-gap: 4%;
   margin-bottom: 200px;
   width: 100%;
-  /* background-color: lightblue; */
 }
 
 .scrapbook-container {
-  /* background-color: rgba(0, 0, 255, 0.653); */
   text-decoration: none;
   cursor: pointer;
 }
@@ -47,8 +41,6 @@
   color: var(--light-pink);
   margin-left: 5%;
 }
-
-/* // 980 */
 
 @media (max-width: 1050px) {
   .scrapbook-content {

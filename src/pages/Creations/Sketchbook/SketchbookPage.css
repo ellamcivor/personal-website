@@ -1,13 +1,9 @@
 .sketchbook-page {
-  /* padding-left: 50px;
-  padding-right: 50px; */
   height: 92vh;
   width: 100vw;
   overflow: hidden;
   display: flex;
   justify-content: center;
-  /* background-color: #f5e6e6; */
-  /* background-image: url('https://i.pinimg.com/736x/62/ad/44/62ad440a1aab57d90afb056c7e9ff8f9.jpg'); */
   color: var(--dark-pink);
 }
 
@@ -16,7 +12,6 @@
   height: 100vh;
   width: 93%;
   overflow: scroll;
-  /* background-color: red; */
 }
 
 .sketchbook-page h2 {
@@ -32,11 +27,9 @@
   column-gap: 4%;
   margin-bottom: 200px;
   width: 100%;
-  /* background-color: lightblue; */
 }
 
 .sketchbook-item-container {
-  /* background-color: red; */
   display: flex;
   flex-direction: column;
 
@@ -50,15 +43,12 @@
 .sketchbook-item-label,
 .sketchbook-item-year {
   width: 100%;
-  /* color: black; */
   color: var(--light-pink);
 }
 
 .sketchbook-item-label {
   font-weight: bold;
 }
-
-/* // 980 */
 
 @media (max-width: 1050px) {
   .sketchbook-content {

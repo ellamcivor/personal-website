@@ -22,6 +22,7 @@ export function ProjectsPage() {
 
   return (
     <div className='projects-page light-pink-background'>
+
       <div className='folders-container green-background'>
         <div className='folders-grid'>
           {projects.map((project) => (
@@ -39,33 +40,44 @@ export function ProjectsPage() {
           ))}
         </div>
       </div>
+
       <div className='projects-content'>
         <div>
           <div className='project-menu'>
+
             <button
               onClick={() => handleTabClick('about')}
               className={selectedTab === 'about' ? 'selected-tab' : 'unselected-tab'}
-            >About</button>
+            >
+              About
+            </button>
+
             <button
               onClick={() => handleTabClick('tech')}
               className={selectedTab === 'tech' ? 'selected-tab' : 'unselected-tab'}
-            >Tech</button>
+            >
+              Tech
+            </button>
+
             <button className='unselected-tab'>
               {selectedProject && (
                 <a
                   className='code-link'
                   href={selectedProject.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target='_blank'
+                  rel='noopener noreferrer'
                 >
                   Link
                 </a>
               )}
             </button>
+
           </div>
+
           <div className='project-window'>
             {selectedFolder && (
               <>
+
                 {selectedTab === 'about' && (
                   <>
                     {selectedProject.description.map((paragraph) => (
@@ -84,6 +96,7 @@ export function ProjectsPage() {
                     ))}
                   </>
                 )}
+
               </>
             )}
 

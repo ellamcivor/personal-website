@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import './Hobbies.css'
 import hobbiesData from './data/hobbies.json'
-// import Stars from './images/stars.png'
 
 export function Hobbies() {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -56,8 +55,6 @@ export function Hobbies() {
           </button>
         </div>
       </div>
-
-      {/* <img src={Stars} className='hobbies-stars' /> */}
 
     </section>
   )

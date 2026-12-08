@@ -8,7 +8,6 @@ export function ScrapbookPage() {
       <div className='scrapbook-content'>
 
         <h2>scrapbooks</h2>
-        {/* <hr /> */}
 
         <div className='scrapbook-grid'>
 

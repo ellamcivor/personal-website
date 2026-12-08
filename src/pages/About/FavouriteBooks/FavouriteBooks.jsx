@@ -13,7 +13,7 @@ export function FavouriteBooks() {
 
         <div className='books-container'>
           {favouriteBooks.map((book) => (
-            <a href={book.goodreadsURL} target="_blank" rel="noreferrer">
+            <a href={book.goodreadsURL} target='_blank' rel='noreferrer'>
               <img src={book.imageURL} className='book' id={book.id} />
             </a>
           ))}

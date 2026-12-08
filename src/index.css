@@ -13,10 +13,8 @@
 }
 
 body {
-  /* font-family: 'Inter Variable', sans-serif; */
   font-family: "Inria Serif", serif;
   margin: 0;
-  /* cursor: url(./images/cursors/default-cursor.png) 0 0, auto; */
 }
 
 button {
@@ -34,7 +32,6 @@ h2 {
 
 p {
   color: var(--light-green);
-  /* width: 30%; */
   line-height: 25px;
 }
 
@@ -50,18 +47,6 @@ hr {
 .pointer {
   cursor: pointer;
 }
-
-/* .star-cursor {
-  cursor: url(./images/cursors/star-cursor.png) 0 0, pointer;
-}
-
-.play-cursor {
-  cursor: url(./images/cursors/play-cursor.png) 0 0, pointer;
-}
-
-.pause-cursor {
-  cursor: url(./images/cursors/pause-cursor.png) 0 0, pointer;
-} */
 
 /* background colours */
 

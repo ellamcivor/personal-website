@@ -28,7 +28,6 @@
   justify-content: center;
   align-items: center;
   cursor: pointer;
-  /* background-color: #f0f0f0; */
 }
 
 .folder img {
@@ -36,11 +35,9 @@
 }
 
 .folder h3 {
-  /* width: 100%; */
   text-align: center;
   padding: 2px 7px;
   border-radius: 10px;
-  /* color: var(--light-pink); */
 }
 
 .unselected-project {
@@ -105,7 +102,6 @@
 }
 
 .project-window h4 {
-  /* margin-bottom: 10px; */
   margin: 0;
 }
 
@@ -152,7 +148,6 @@
   .folders-grid {
     grid-template-columns: repeat(3, 1fr);
     row-gap: 10px;
-    /* margin-top: 100px; */
   }
 
   .folder {
@@ -164,21 +159,3 @@
     width: 350px;
   }
 }
-
-/* @media (max-width: 600px) {
-
-  .folders-grid {
-    grid-template-columns: repeat(3, 1fr);
-    row-gap: 10px;
-    /* margin-top: 100px; */
-/* }
-
-.folder {
-  width: 100px;
-}
-
-.project-window {
-  height: 200px;
-  width: 350px;
-}
-} */

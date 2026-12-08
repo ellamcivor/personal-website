@@ -30,17 +30,17 @@ export function ContactPage() {
 
       <h2 className='contact-header'>find me elsewhere!</h2>
 
-      <a href="/data/Ella_McIvor_Resume_2026.pdf" target="_blank" rel="noreferrer" className='contact-link'>
+      <a href='/data/Ella_McIvor_Resume_2026.pdf' target='_blank' rel='noreferrer' className='contact-link'>
         <img src={CVIcon} className='contact-icon' />
         CV
       </a>
 
-      <a href="https://github.com/ellamcivor" target="_blank" rel="noreferrer" className='contact-link'>
+      <a href='https://github.com/ellamcivor' target='_blank' rel='noreferrer' className='contact-link'>
         <img src={GitHubIcon} className='contact-icon' />
         ellamcivor
       </a>
 
-      <a href="https://www.linkedin.com/in/ella-mcivor-588272265/" target="_blank" rel="noreferrer" className='contact-link'>
+      <a href='https://www.linkedin.com/in/ella-mcivor-588272265/' target='_blank' rel='noreferrer' className='contact-link'>
         <img src={LinkedInIcon} className='contact-icon' />
         ella mcivor
       </a>
@@ -59,7 +59,7 @@ export function ContactPage() {
 
       {copied && (
         <div
-          className="copy-tooltip"
+          className='copy-tooltip'
           style={{
             left: mousePosition.x + 15,
             top: mousePosition.y + 15
