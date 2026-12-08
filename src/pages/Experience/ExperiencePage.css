@@ -11,11 +11,13 @@
   width: 100%;
   /* background-color: red; */
   overflow: scroll;
-  padding-bottom: 250px;
+  /* padding-bottom: 250px; */
+  padding-bottom: 10%;
 }
 
 .experience-section {
   padding: 50px 100px 100px;
+  overflow-x: scroll;
 }
 
 .experience-title {

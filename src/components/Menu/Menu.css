@@ -24,3 +24,13 @@
 .selected {
   color: var(--dark-dark-pink);
 }
+
+@media (max-width: 600px) {
+  .menu {
+    padding: 25px 0px 25px 0px;
+  }
+
+  .tab {
+    font-size: 1rem;
+  }
+}

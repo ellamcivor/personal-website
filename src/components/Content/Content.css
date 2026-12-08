@@ -1,32 +1,38 @@
 .content {
-	height: calc(100dvh - var(--menu-height));
-	overflow-y: auto;
-	overflow-x: hidden;
-	/* scroll-snap-type: y mandatory; */
-	width: 100%;
+  height: calc(100dvh - var(--menu-height));
+  overflow-y: auto;
+  overflow-x: hidden;
+  /* scroll-snap-type: y mandatory; */
+  width: 100%;
 }
 
 .page {
-	width: 100%;
+  width: 100%;
 }
 
 .screen {
   /* height: calc(100dvh - var(--menu-height));
   min-height: calc(100dvh - var(--menu-height)); */
-	width: 100%;
-	/* aspect-ratio: 16 / 9; */
-	height: 700px;
+  width: 100%;
+  /* aspect-ratio: 16 / 9; */
+  height: 700px;
   scroll-snap-align: start;
-	overflow: hidden;
-	display: flex; 
-	justify-content: center;
+  display: flex;
+  justify-content: center;
+  /* overflow: hidden; */
 }
 
+/* @media (max-width: 600px) {
+  .screen {
+    height: 300px;
+  }
+} */
+
 .screen-content {
-	width: 1100px;
-	height: 100%;
-	flex-shrink: 0;
-	/* background-color: brown; */
+  width: 1100px;
+  height: 100%;
+  flex-shrink: 0;
+  /* background-color: brown; */
 }
 
 .sideways-up {
