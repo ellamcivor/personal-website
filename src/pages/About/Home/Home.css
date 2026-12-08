@@ -1,33 +1,43 @@
-.home-container {
-  /* background-color: var(--light-pink); */
-}
-
 .home-container p {
-  width: 30%;
+  width: 40%;
+  text-align: justify;
 }
 
 .home-content {
   position: relative;
+  /* background-color: red; */
+  /* margin-left: 100px; */
+  /* display: flex;
+  flex-direction: column;
+  justify-content: space-between; */
 }
 
 .home-title {
   color: var(--dark-green);
-  font-size: 8rem;
+  /* font-size: 8rem; */
+  font-size: 10rem;
   width: 30%;
-  line-height: 100%;
-  margin-top: 2%;
+  line-height: 90%;
+  margin-top: 5%;
+  margin-bottom: 50px;
+}
+
+.home-title span {
+  margin-left: -50px;
 }
 
 .self-photo {
   position: absolute;
   height: 99%;
   bottom: 0;
-  left: 33%;
+  /* left: 33%; */
+  left: 42%;
 }
 
 .home-stars {
   position: absolute;
   height: 90%;
   top: 5%;
-  left: 55%;
+  /* left: 55%; */
+  left: 65%;
 }

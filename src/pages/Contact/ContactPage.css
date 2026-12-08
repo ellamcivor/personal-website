@@ -22,6 +22,7 @@
   margin-bottom: 30px;
   height: 5%;
   display: flex;
+  align-items: center;
   text-decoration: none;
   z-index: 5;
 }
@@ -43,6 +44,39 @@
   margin: 0;
   color: var(--dark-green);
   z-index: 5;
+}
+
+.copy-tooltip {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+
+  background-color: #EBC7B8;
+  color: #333;
+  padding: 5px 12px;
+  border: 1px solid #B56F6F;
+  border-radius: 4px;
+
+  font-size: 0.85rem;
+  animation: tooltipFade 2s ease forwards;
+}
+
+@keyframes tooltipFade {
+  0% {
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  80% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
 }
 
 .contact-image {

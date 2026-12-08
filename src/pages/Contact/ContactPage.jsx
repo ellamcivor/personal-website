@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import './ContactPage.css'
 import Me from './images/me.png'
 import CVIcon from './images/cv.PNG'
@@ -6,6 +7,24 @@ import GitHubIcon from './images/github.PNG'
 import EmailIcon from './images/email.PNG'
 
 export function ContactPage() {
+  const email = 'emcivorr@gmail.com'
+  const [copied, setCopied] = useState(false)
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 })
+
+  const handleCopy = async (e) => {
+    try {
+      await navigator.clipboard.writeText(email)
+      setMousePosition({ x: e.clientX, y: e.clientY })
+      setCopied(true)
+
+      setTimeout(() => {
+        setCopied(false)
+      }, 2000)
+    } catch (error) {
+      console.error(error)
+    }
+  }
+
   return (
     <div className='contact-page light-pink-background'>
 
@@ -27,10 +46,28 @@ export function ContactPage() {
       </a>
 
       {/* make copiable on click */}
-      <div className='contact-link pointer'>
+      <div
+        className='contact-link pointer'
+        onClick={handleCopy}
+        onMouseMove={(e) =>
+          setMousePosition({ x: e.clientX, y: e.clientY })
+        }
+      >
         <img src={EmailIcon} className='contact-icon' />
         <p className='contact-email'>emcivorr@gmail.com</p>
       </div>
+
+      {copied && (
+        <div
+          className="copy-tooltip"
+          style={{
+            left: mousePosition.x + 15,
+            top: mousePosition.y + 15
+          }}
+        >
+          Copied!
+        </div>
+      )}
 
       <img src={Me} className='contact-image' />
 

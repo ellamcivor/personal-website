@@ -53,7 +53,7 @@
     "date": "2022",
     "fileColor": "darkPurple",
     "description": [
-      "This is a Tic Tac Toe application with a graphical user interface as my first experience building a front-end application. The project includes two game modes: a classic version and a Number Tic Tac Toe variation, where the players use assigned odd and even numbers instead of Xs and Os. The application features a full game flow, including a main menu, player profile loading and the ability to start new or resume saved games. I also implemented functionality for saving and loading both game states and player data. Building this project helped me understand how to design user interfaces, manage game state, and structure larger applications, and it marked my introduction to combining logic with visual components in a user-facing program."
+      "This Tic Tac Toe application with a graphical user interface was my first experience building a front-end application. The project includes two game modes: a classic version and a Number Tic Tac Toe variation, where the players use assigned odd and even numbers instead of Xs and Os. The application features a full game flow, including a main menu, player profile loading and the ability to start new or resume saved games. I also implemented functionality for saving and loading both game states and player data. Building this project helped me understand how to design user interfaces, manage game state, and structure larger applications, and it marked my introduction to combining logic with visual components in a user-facing program."
     ],
     "technologies": [
       {
