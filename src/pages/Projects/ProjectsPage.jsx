@@ -1,57 +1,95 @@
 import { useState } from 'react'
 import './ProjectsPage.css'
-import projectsData from './data/projects.json'
+import Folder from './images/folder.png'
+import projects from './data/projects.json'
 
 export function ProjectsPage() {
-  const [expandedProject, setExpandedProject] = useState(null)
+  const [selectedFolder, setSelectedFolder] = useState('1')
 
-  const toggleProject = (projectName) => {
-    setExpandedProject((prev) =>
-      prev === projectName ? null : projectName
-    )
+  const handleProjectClick = (project) => {
+    setSelectedFolder(project)
   }
+
+  const [selectedTab, setSelectedTab] = useState('about')
+
+  const handleTabClick = (tab) => {
+    setSelectedTab(tab)
+  }
+
+  const selectedProject = projects.find(
+    (project) => project.id === selectedFolder
+  );
 
   return (
     <div className='projects-page light-pink-background'>
-      <div className='projects-content'>
-
-        {projectsData.map((project) => (
-          <div className='project-container' key={project.name}>
-
-            <h2
-              className='project-title'
-              onClick={() => toggleProject(project.name)}
+      <div className='folders-container green-background'>
+        <div className='folders-grid'>
+          {projects.map((project) => (
+            <div
+              className='folder'
+              key={project.id}
+              onClick={() => {
+                handleProjectClick(project.id)
+                handleTabClick('about')
+              }}
             >
-              {project.name}
-            </h2>
+              <img src={Folder} alt='Folder' />
+              <h3 className={`${project.id === selectedFolder ? 'selected-project' : 'unselected-project'}`}>{project.name}</h3>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className='projects-content'>
+        <div>
+          <div className='project-menu'>
+            <button
+              onClick={() => handleTabClick('about')}
+              className={selectedTab === 'about' ? 'selected-tab' : 'unselected-tab'}
+            >About</button>
+            <button
+              onClick={() => handleTabClick('tech')}
+              className={selectedTab === 'tech' ? 'selected-tab' : 'unselected-tab'}
+            >Tech</button>
+            <button className='unselected-tab'>
+              {selectedProject && (
+                <a
+                  className='code-link'
+                  href={selectedProject.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Link
+                </a>
+              )}
+            </button>
+          </div>
+          <div className='project-window'>
+            {selectedFolder && (
+              <>
+                {selectedTab === 'about' && (
+                  <>
+                    {selectedProject.description.map((paragraph) => (
+                      <p className='description-paragraph'>{paragraph}</p>
+                    ))}
+                  </>
+                )}
 
-            <div className={`project-dropdown ${expandedProject === project.name ? 'expanded' : ''}`}>
-              <div className='project-dropdown-inner'>
-                <div className='project-content'>
-                  <h3>About</h3>
-                  <p className='project-description'>
-                    {project.description}
-                    <br /><br />
-                    {project.personalThoughts && project.personalThoughts}
-                  </p>
-
-                  <h3>Tech</h3>
-                  <div className='tech-list project-description'>
-                    {project.technologies.map((tech) => (
+                {selectedTab === 'tech' && (
+                  <>
+                    {selectedProject.technologies.map((tech) => (
                       <div key={tech.name}>
                         <h4>{tech.name}</h4>
-                        {tech.use}
+                        <p className='tech-use'>{tech.use}</p>
                       </div>
                     ))}
-                  </div>
-                </div>
-              </div>
-            </div>
+                  </>
+                )}
+              </>
+            )}
 
           </div>
-        ))}
-
+        </div>
       </div>
-    </div>
+    </div >
   )
 }

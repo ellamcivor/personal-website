@@ -4,7 +4,12 @@
     "name": "molecule replicator",
     "date": "2023",
     "fileColor": "lightPurple",
-    "description": "This is a full-stack application that converts molecular structure files into visual molecule renderings in the browser. The system parses uploaded SDF (Structure Data File) molecules, processes their atomic and bond data using a custom C library, and dynamically generates SVG graphics for visualization.\n\nAt the core of the project is a low-level molecular data processing library written in C. The library implements data structures for atoms, bonds, and molecules, along with algorithms for coordinate transformations, sorting atoms by depth, and performing matrix-based rotations in 3D space. Dynamic memory management and pointer-based data structures were used to efficiently represent and manipulate molecular models.\n\nThe C library is compiled into a shared object and exposed to Python using SWIG, allowing it to be integrated into a Python-based web server. The server handles HTTP requests, processes uploaded molecule files, constructs molecular models using the C library, and generates SVG-based visualizations that are served directly to the browser.\n\nThis project demonstrates the integration of systems programming with web-technologies, combining low-level development, Python backend services, and browser-based rendering to build a complete full-stack application.",
+    "description": [
+      "This is a full-stack application that converts molecular structure files into visual molecule renderings in the browser. The system parses uploaded SDF (Structure Data File) molecules, processes their atomic and bond data using a custom C library, and dynamically generates SVG graphics for visualization.",
+      "At the core of the project is a low-level molecular data processing library written in C. The library implements data structures for atoms, bonds, and molecules, along with algorithms for coordinate transformations, sorting atoms by depth, and performing matrix-based rotations in 3D space. Dynamic memory management and pointer-based data structures were used to efficiently represent and manipulate molecular models.",
+      "The C library is compiled into a shared object and exposed to Python using SWIG, allowing it to be integrated into a Python-based web server. The server handles HTTP requests, processes uploaded molecule files, constructs molecular models using the C library, and generates SVG-based visualizations that are served directly to the browser.",
+      "This project demonstrates the integration of systems programming with web-technologies, combining low-level development, Python backend services, and browser-based rendering to build a complete full-stack application. This project was my first experience building a full-stack application. It was the first time I worked with HTML, CSS, and JavaScript on the front end, as well as my first time using Python for backend development. Exploring front-end development felt like discovering an entirely new side of programming, and I quickly found the process of building interactive interfaces both creative and rewarding.\n\nBecause I was new to front-end technologies at the time, the visual design of the application is fairly simple. However, the project represents an important milestone in my development and highlights how much my front-end skills have evolved since then. My personal website demonstrates the progress I've made after learning modern frameworks such as React.\n\nWhen I first approached this project, it felt overwhelming due to the number of different technologies involved. One of the most valuable lessons I learned was how to break a large system into smaller, manageable components. By focusing on solving on piece of the problem at a time, the overall project became far more approachable and ultimately much easier implement"
+    ],
     "keyConcepts": [
       "Systems programming and memory management",
       "C/Python interoperability",
@@ -13,7 +18,6 @@
       "Web server development and HTTP handling",
       "Dynamic SVG graphics generation"
     ],
-    "personalThoughts": "This project was my first experience building a full-stack application. It was the first time I worked with HTML, CSS, and JavaScript on the front end, as well as my first time using Python for backend development. Exploring front-end development felt like discovering an entirely new side of programming, and I quickly found the process of building interactive interfaces both creative and rewarding.\n\nBecause I was new to front-end technologies at the time, the visual design of the application is fairly simple. However, the project represents an important milestone in my development and highlights how much my front-end skills have evolved since then. My personal website demonstrates the progress I've made after learning modern frameworks such as React.\n\nWhen I first approached this project, it felt overwhelming due to the number of different technologies involved. One of the most valuable lessons I learned was how to break a large system into smaller, manageable components. By focusing on solving on piece of the problem at a time, the overall project became far more approachable and ultimately much easier implement.",
     "technologies": [
       {
         "name": "C",
@@ -48,7 +52,9 @@
     "name": "tic tac toe",
     "date": "2022",
     "fileColor": "darkPurple",
-    "description": "This is a Tic Tac Toe application with a graphical user interface as my first experience building a front-end application. The project includes two game modes: a classic version and a Number Tic Tac Toe variation, where the players use assigned odd and even numbers instead of Xs and Os. The application features a full game flow, including a main menu, player profile loading and the ability to start new or resume saved games. I also implemented functionality for saving and loading both game states and player data. Building this project helped me understand how to design user interfaces, manage game state, and structure larger applications, and it marked my introduction to combining logic with visual components in a user-facing program.",
+    "description": [
+      "This is a Tic Tac Toe application with a graphical user interface as my first experience building a front-end application. The project includes two game modes: a classic version and a Number Tic Tac Toe variation, where the players use assigned odd and even numbers instead of Xs and Os. The application features a full game flow, including a main menu, player profile loading and the ability to start new or resume saved games. I also implemented functionality for saving and loading both game states and player data. Building this project helped me understand how to design user interfaces, manage game state, and structure larger applications, and it marked my introduction to combining logic with visual components in a user-facing program."
+    ],
     "technologies": [
       {
         "name": "Java",
@@ -74,7 +80,9 @@
     "name": "personal website",
     "date": "2026",
     "fileColor": "green",
-    "description": "I developed this personal portfolio website using React, designed as an interactive digital journal that reflects both my professional experience and personal interests. The site is styled like a notebook, with clickable tabs that organize sections such as my skills, experience, hobbies and creative projects. Inspired by my love for digital scrapbooking and journaling, I created a scrapbook-style aesthetic using custom drawings and layered design elements to make the experience more expressive. This project gave me the opportunity to further develop my front-end skills while also leaning into my creativity and having the freedom to design something that truly feels like me. I approached it as both a coding project and an art project, with the goal of creating a portfolio that not only shares my work, but also helps people get to know my personality.",
+    "description": [
+      "I developed this personal portfolio website using React, designed as an interactive digital journal that reflects both my professional experience and personal interests. The site is styled like a notebook, with clickable tabs that organize sections such as my skills, experience, hobbies and creative projects. Inspired by my love for digital scrapbooking and journaling, I created a scrapbook-style aesthetic using custom drawings and layered design elements to make the experience more expressive. This project gave me the opportunity to further develop my front-end skills while also leaning into my creativity and having the freedom to design something that truly feels like me. I approached it as both a coding project and an art project, with the goal of creating a portfolio that not only shares my work, but also helps people get to know my personality."
+    ],
     "technologies": [
       {
         "name": "React",
@@ -113,7 +121,9 @@
     "name": "hangman",
     "date": "2026",
     "fileColor": "yellow",
-    "description": "This is a classic hangman game using React, where the player guesses words generated by the computer based on the selected category. The game logic was implemented in JavaScript, handling things like word selection, user input, and game state. The game includes features like an on-screen keyboard as well as support for physical keyboard input, a custom stick figure illustration that visually tracks remaining guesses, and a hint system with up to three hints per round. The game includes a menu popup that allows players to start a new round at any time, switch between different word categories, and view instructions on how to play. For the front-end, I went with a retro-inspired theme and designed all the visuals myself in Figma, including elements like the gingham background and the main game container, which gave me the chance to combine both my development and design skills.",
+    "description": [
+      "This is a classic hangman game using React, where the player guesses words generated by the computer based on the selected category. The game logic was implemented in JavaScript, handling things like word selection, user input, and game state. The game includes features like an on-screen keyboard as well as support for physical keyboard input, a custom stick figure illustration that visually tracks remaining guesses, and a hint system with up to three hints per round. The game includes a menu popup that allows players to start a new round at any time, switch between different word categories, and view instructions on how to play. For the front-end, I went with a retro-inspired theme and designed all the visuals myself in Figma, including elements like the gingham background and the main game container, which gave me the chance to combine both my development and design skills."
+    ],
     "technologies": [
       {
         "name": "React",
