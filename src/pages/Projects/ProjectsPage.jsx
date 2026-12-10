@@ -1,9 +1,11 @@
-import { useState } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import './ProjectsPage.css'
 import Folder from './images/folder.png'
 import projects from './data/projects.json'
 
 export function ProjectsPage() {
+  const projectWindowRef = useRef(null)
+
   const [selectedFolder, setSelectedFolder] = useState('1')
 
   const handleProjectClick = (project) => {
@@ -19,6 +21,12 @@ export function ProjectsPage() {
   const selectedProject = projects.find(
     (project) => project.id === selectedFolder
   );
+
+  useEffect(() => {
+    if (projectWindowRef.current) {
+      projectWindowRef.current.scrollTop = 0
+    }
+  }, [selectedFolder], [selectedTab])
 
   return (
     <div className='projects-page light-pink-background'>
@@ -74,7 +82,7 @@ export function ProjectsPage() {
 
           </div>
 
-          <div className='project-window'>
+          <div className='project-window' ref={projectWindowRef}>
             {selectedFolder && (
               <>
 
