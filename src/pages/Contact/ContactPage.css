@@ -1,40 +1,20 @@
-/* .contact-page {
-  display: flex;
-  flex-direction: column;
-  height: 68vh;
-  padding: 100px;
-  position: relative;
-  overflow: hidden;
-  background-size: cover;
-} */
-
-/* .contact-page {
-  display: flex;
-  flex-direction: column;
-  height: 92vh;
-  padding: 100px;
-  position: relative;
-  overflow: hidden;
-  min-width: 1200px;
-  box-sizing: border-box;
-} */
-
 .contact-page {
   height: 92vh;
   display: flex;
   justify-content: center;
   align-items: center;
   position: relative;
+  overflow-x: scroll;
 }
 
 .contact-content {
   display: flex;
   flex-direction: column;
   height: 90%;
+  /* width: 90%; */
   aspect-ratio: 16 / 9;
   padding: 100px;
   position: relative;
-  /* overflow: hidden; */
   min-width: 1200px;
   min-height: 650px;
   box-sizing: border-box;
@@ -112,14 +92,6 @@
   }
 }
 
-/* .contact-image {
-  position: absolute;
-  height: 90%;
-  bottom: 0;
-  right: 0;
-  z-index: 3;
-} */
-
 .contact-image {
   position: absolute;
   height: 90%;
@@ -135,9 +107,3 @@
   height: 18%;
   filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 0.5));
 }
-
-/* @media (max-width: 1200px) {
-  .contact-image {
-    right: calc((1200px - 100vw) / 2);
-  }
-} */
