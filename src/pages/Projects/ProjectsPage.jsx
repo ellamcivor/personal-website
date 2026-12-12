@@ -4,6 +4,10 @@ import Folder from './images/folder.png'
 import projects from './data/projects.json'
 
 export function ProjectsPage() {
+  useEffect(() => {
+    document.title = "Projects - Ella McIvor"
+  }, [])
+
   const projectWindowRef = useRef(null)
 
   const [selectedFolder, setSelectedFolder] = useState('1')

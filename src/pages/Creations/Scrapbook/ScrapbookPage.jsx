@@ -1,8 +1,13 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router'
 import './ScrapbookPage.css'
 import scrapbookData from '../data/scrapbookData.json'
 
 export function ScrapbookPage() {
+  useEffect(() => {
+    document.title = "Scrapbooks - Ella McIvor"
+  }, [])
+
   return (
     <div className='page scrapbook-page green-background'>
       <div className='scrapbook-content'>

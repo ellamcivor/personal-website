@@ -1,7 +1,12 @@
+import { useEffect } from 'react'
 import './ExperiencePage.css'
 import experienceData from './data/experience.json'
 
 export function ExperiencePage() {
+  useEffect(() => {
+    document.title = "Experience - Ella McIvor"
+  }, [])
+
   return (
     <div className='experience-page light-pink-background'>
       <div className='experience-content'>

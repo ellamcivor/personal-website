@@ -1,7 +1,12 @@
+import { useEffect } from 'react'
 import './SketchbookPage.css'
 import sketchbookData from '../data/sketchbookData.json'
 
 export function SketchbookPage() {
+  useEffect(() => {
+    document.title = "Sketchbook - Ella McIvor"
+  }, [])
+
   return (
     <div className='sketchbook-page green-background'>
 

@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import './AboutPage.css'
 import { Home } from './Home/Home'
 import { FavouriteBooks } from './FavouriteBooks/FavouriteBooks'
@@ -6,6 +7,10 @@ import { Essentials } from './Essentials/Essentials'
 import { Hobbies } from './Hobbies/Hobbies'
 
 export function AboutPage() {
+  useEffect(() => {
+    document.title = "Home - Ella McIvor"
+  }, [])
+
   return (
     <div className='page about-page'>
       <Home />

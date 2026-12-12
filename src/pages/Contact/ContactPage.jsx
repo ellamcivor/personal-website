@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './ContactPage.css'
 import Me from './images/me.png'
 import CVIcon from './images/cv.PNG'
@@ -8,6 +8,10 @@ import EmailIcon from './images/email.PNG'
 import PushPin from './images/push-pin.png'
 
 export function ContactPage() {
+  useEffect(() => {
+    document.title = "Contact - Ella McIvor"
+  }, [])
+
   const email = 'emcivorr@gmail.com'
   const [copied, setCopied] = useState(false)
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 })

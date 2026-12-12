@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router'
 import './CreationsPage.css'
 import Crochet from '/images/crochet/dumpling-stuffy.png'
@@ -5,6 +6,10 @@ import Sketchbook from '/images/sketchbook/watercolor1.png'
 import Scrapbook from '/images/scrapbook/California2025/California2025-01.png'
 
 export function CreationsPage() {
+  useEffect(() => {
+    document.title = "Creations - Ella McIvor"
+  }, [])
+
   return (
     <div className='page creations-page green-background'>
 

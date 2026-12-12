@@ -13,6 +13,7 @@ import { ContactPage } from '../../pages/Contact/ContactPage'
 export function Content() {
   return (
     <div className='content'>
+
       <Routes>
         <Route index element={<AboutPage />} />
         <Route path='/creations'>
@@ -28,6 +29,7 @@ export function Content() {
         <Route path='/experience' element={<ExperiencePage />} />
         <Route path='/contact' element={<ContactPage />} />
       </Routes>
+
     </div>
   )
 }

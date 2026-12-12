@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { useParams } from 'react-router';
 import './IndividualScrapbookPage.css';
 import { FlipBook } from './FlipBook'
@@ -9,6 +10,10 @@ export function IndividualScrapbookPage() {
   const scrapbook = scrapbookData.find(
     (item) => item.id === scrapbookId
   )
+
+  useEffect(() => {
+    document.title = `${scrapbook ? scrapbook.title : 'Scrapbooks'} - Ella McIvor`
+  }, [])
 
   if (!scrapbook) {
     return <h2>Scrapbook not found!</h2>
